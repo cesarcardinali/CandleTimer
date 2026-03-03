@@ -1,0 +1,70 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="annotated-types" />
+          <option value="anyio" />
+          <option value="asn1crypto" />
+          <option value="base58" />
+          <option value="bit" />
+          <option value="bitcoin" />
+          <option value="bitcoinlib" />
+          <option value="certifi" />
+          <option value="cffi" />
+          <option value="charset-normalizer" />
+          <option value="coincurve" />
+          <option value="colorama" />
+          <option value="comtypes" />
+          <option value="distlib" />
+          <option value="distro" />
+          <option value="ecdsa" />
+          <option value="filelock" />
+          <option value="greenlet" />
+          <option value="h11" />
+          <option value="httpcore" />
+          <option value="httpx" />
+          <option value="idna" />
+          <option value="keyboard" />
+          <option value="MouseInfo" />
+          <option value="mss" />
+          <option value="numpy" />
+          <option value="openai" />
+          <option value="opencv-python" />
+          <option value="packaging" />
+          <option value="Pillow" />
+          <option value="pipenv" />
+          <option value="platformdirs" />
+          <option value="PyAutoGUI" />
+          <option value="pycoin" />
+          <option value="pycparser" />
+          <option value="pycryptodome" />
+          <option value="pydantic" />
+          <option value="pydantic_core" />
+          <option value="pygame" />
+          <option value="PyGetWindow" />
+          <option value="PyMsgBox" />
+          <option value="pynput" />
+          <option value="pyperclip" />
+          <option value="PyRect" />
+          <option value="PyScreeze" />
+          <option value="pytesseract" />
+          <option value="python-bitcoinlib" />
+          <option value="pytweening" />
+          <option value="pywin32" />
+          <option value="pywinauto" />
+          <option value="requests" />
+          <option value="setuptools" />
+          <option value="six" />
+          <option value="sniffio" />
+          <option value="SQLAlchemy" />
+          <option value="tqdm" />
+          <option value="typing_extensions" />
+          <option value="urllib3" />
+          <option value="virtualenv" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
