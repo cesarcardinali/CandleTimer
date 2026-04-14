@@ -1,46 +1,43 @@
+# main.py
+
 import time
-from classes.keyboard_menu import KeyboardMenu
+import ctypes
+import logging
+
+from classes.config import State
+from classes import settings_manager
 from classes.audio_player import AudioPlayer
+from classes.keyboard_menu import KeyboardMenu
 
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s  %(levelname)s  %(message)s",
+    datefmt="%H:%M:%S",
+)
 
+# ── Prioridade do processo ────────────────────────────────────────────────────
+try:
+    ctypes.windll.kernel32.SetPriorityClass(
+        ctypes.windll.kernel32.GetCurrentProcess(),
+        0x00008000,  # ABOVE_NORMAL_PRIORITY_CLASS
+    )
+except Exception:
+    pass
 
-'''
-# Inicializa o modulo de teclado
-menu = KeyboardMenu()
-menu.start()
-'''
+# ── Carrega configurações salvas (popula o State antes de tudo) ───────────────
+settings_manager.carregar()
 
-# Inicializa o modulo de audio
+# ── Inicializa o player com os valores do State ───────────────────────────────
 player = AudioPlayer()
-player.set_audio("audio/1.mp3")
-player.config_to_candles(5, 40)
+player.set_audio(State.audio_path)
+player.set_volume(State.volume)
+player.config_to_candles(State.candle, State.avanco)
 player.play()
-player.set_volume(0.2)
 
+# ── Inicializa o menu (passa o player para aplicar mudanças em runtime) ───────
+menu = KeyboardMenu(player=player)
+menu.start()
 
-# Loop principal
+# ── Loop principal ────────────────────────────────────────────────────────────
 while True:
-    '''
-    value = menu.get_last_input(block=False)
-
-    if value is not None:
-        print(f"Recebi na thread principal: {value}")
-
-        if value == 0:
-            print("Encerrando...")
-            break
-    '''
-    # Aqui fica sua lógica principal
     time.sleep(1)
-
-
-def trocar_beep(opcao):
-    player.set_audio(f"audio/{str(opcao)}.mp3")
-
-
-def configura_volume(nivel):
-    player.set_volume(nivel/100.0)
-
-
-def configura_modo_candle(tempo_vela, avanco):
-    player.config_to_candles(tempo_vela, avanco)

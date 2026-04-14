@@ -5,24 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e7244e09-aff3-4920-a160-275b97817cac" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/CandleAlerter.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/audio/1.mp3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/audio/2.mp3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/audio/3.mp3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/audio/4.mp3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/audio/5.mp3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/audio/alert_beep.wav" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/audio/soft_chime.wav" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/classes/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/classes/audio_player.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/classes/keyboard_menu.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/externalDependencies.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/classes/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/classes/settings_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/classes/window_manager.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/classes/audio_player.py" beforeDir="false" afterPath="$PROJECT_DIR$/classes/audio_player.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/classes/keyboard_menu.py" beforeDir="false" afterPath="$PROJECT_DIR$/classes/keyboard_menu.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,13 +45,15 @@
     &quot;Python.main.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;H:/Desenvolvimento/CandleAlerter/audio&quot;,
+    &quot;last_opened_file_path&quot;: &quot;H:/Desenvolvimento/CandleAlerter/classes&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
   }
 }</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="H:\Desenvolvimento\CandleAlerter\classes" />
       <recent name="H:\Desenvolvimento\CandleAlerter\audio" />
     </key>
     <key name="MoveFile.RECENT_KEYS">

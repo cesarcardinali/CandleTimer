@@ -1,0 +1,9 @@
+{
+  "ligado": true,
+  "volume": 0.9,
+  "candle": 5,
+  "minimizar": true,
+  "audio_path": "audio\\4.mp3",
+  "repeticoes": 2,
+  "avanco": 40
+}
